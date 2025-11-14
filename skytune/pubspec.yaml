@@ -1,0 +1,34 @@
+name: skytune
+description: A premium music app with glassmorphism UI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.0.1
+  path_provider: ^2.1.1
+  on_audio_query: ^2.6.2
+  just_audio: ^0.9.36
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/background/
+    - assets/icons/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/favicon.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/icons/favicon.png"
